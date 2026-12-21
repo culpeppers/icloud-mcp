@@ -92,6 +92,10 @@
 !dev/hooks/pre-push
 !docs/
 !docs/*.md
+!deploy/
+!deploy/macos/
+!deploy/macos/*.sh
+!deploy/macos/icloud.env.example
 
 # Belt and braces: these must never be tracked, whatever the rules above say.
 dev/privacy-denylist.local.txt
